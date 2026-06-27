@@ -1,0 +1,9 @@
+apiVersion: v2
+name: rsds-frontend
+description: RSDS frontend web application
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+maintainers:
+  - name: RSDS Platform Team
+    email: platform@rsds.example.com
